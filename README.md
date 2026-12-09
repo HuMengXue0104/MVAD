@@ -5,7 +5,10 @@ The MVAD dataset has been adopted as the official dataset for the “IJCAI 2026 
 MVAD is the first general-purpose dataset specifically designed for detecting AI-generated multimodal video-audio
 ![](imgs/stastics.png)
 ## MVAD Dataset Download
-The version issue has been resolved, so everyone can use it. The training set has been uploaded, and the test set is still being uploaded.
+#### modelscope
+https://modelscope.cn/datasets/MengxueBoBo/MVAD
+#### huggingface
+https://huggingface.co/datasets/mengxuebobo/MVAD
 ## :file_folder: Dataset Overview
 ### Statistics of  multimodal video-audio data in the MVAD dataset:
 Reflecting the diversity of multimodal video-audio content in real-world scenarios, MVAD spans two visual domains (realistic and anime-style) and covers four primary categories: humans, animals, objects, and scenes. The dataset incorporates three video-audio forgery types and four modality combinations (fake-fake, fake-real, real-fake, real-real). As shown in Table, MVAD contains 205,758 multimodal video-audio samples generated using over 20 distinct methods, including  forged and 101,000 authentic samples. Following conventional dataset design principles , MVAD maintains a 1:1 ratio between forged and authentic samples. The distribution across modality combinations is as follows: fake-fake (62,178 samples), real-fake (31,880), fake-real (10,700), and real-real (101,000).
@@ -25,11 +28,6 @@ Reflecting the diversity of multimodal video-audio content in real-world scenari
 | kling2.5Turbo      | F-F      | -                    | 5-10s    | 297   | -     |       |             |
 | Humo               | F-R      | -                    | 3s       | 8800  | -     |  8800 |             |
 
-
-#### modelscope
-https://modelscope.cn/datasets/MengxueBoBo/MVAD
-#### huggingface
-https://huggingface.co/datasets/mengxuebobo/MVAD
 ### Demos of four multimodal video-audio data types
 #### Fake Video - Fake Audio
 ![animal](demos/Fake_Fake/fake_fake_animal.gif)
